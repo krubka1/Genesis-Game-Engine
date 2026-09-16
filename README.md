@@ -170,6 +170,4 @@ MIT
 
 ---
 
-<p align="center">
-  Built by <a href="https://github.com/Abrorismoiljanov">Abrorismoiljanov</a>
-</p>
+
