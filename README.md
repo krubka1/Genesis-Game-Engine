@@ -19,7 +19,7 @@ Genesis is a personal game engine project — an editor and runtime for 2D games
 
 The engine uses an **Entity Component System** architecture, where entities are just IDs and behavior lives in components. The editor is built on ImGui with docking, and the whole thing is cross-platform (Linux, Windows, macOS).
 
-Built with [cart](https://github.com/Abrorismoiljanov/cart) — a C++ build tool I also created.
+Built with [cart](https://github.com/krubka1/cart) — a C++ build tool I also created.
 
 ---
 
