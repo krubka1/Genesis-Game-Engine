@@ -164,6 +164,11 @@ cart build
 
 ---
 
+## How this was made
+
+I wrote the engine by hand in February and March 2026, when I was 16, before I
+started using AI tools.
+
 ## License
 
 MIT
